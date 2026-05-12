@@ -1,0 +1,1 @@
+{"mappings":"ACCA,cAIA","sources":["index.9d7ffc6c.css","src/style.css"],"sourcesContent":["body {\n  margin: 0;\n}\n\n.stars {\n  display: flex;\n}\n/*# sourceMappingURL=index.9d7ffc6c.css.map */\n","/* add styles here */\nbody {\n  margin: 0;\n}\n\n.stars {\n  display: flex;\n}\n"],"names":[],"version":3,"file":"index.9d7ffc6c.css.map"}
